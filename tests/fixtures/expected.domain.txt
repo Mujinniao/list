@@ -1,0 +1,16 @@
+@@||*.foo.example.com^
+@@||*.wildroot.example^
+@@||a.b.c.d.e.f.g.h.example.com^
+@@||keep.parent2.com^$important
+@@||sub.ads.example.com^
+||bar.com^
+||dotdomain.com^
+||example.com^
+||foo.com^
+||imp.com^
+||nd.example.net^
+||parent2.com^
+||spaced.com^
+||upper.com^
+||wildroot.example^
+||x.com^

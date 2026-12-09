@@ -11,15 +11,25 @@ permissions:
   contents: write
   actions: write
 
+concurrency:
+  group: update-rules
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
     - uses: actions/checkout@v4
+      with:
+        fetch-depth: 1
 
     - name: Set execute permission
-      run: chmod +x ./mod.sh
+      run: chmod +x ./mod.sh tests/run.sh
+
+    - name: Run tests
+      run: ./tests/run.sh
 
     - name: Run script
       run: ./mod.sh
@@ -33,7 +43,7 @@ jobs:
         mkdir -p "$OUT"
         mv domain.txt modify.txt adall.txt "$OUT/"
 
-        git fetch origin data:refs/remotes/origin/data || true
+        git fetch --depth=1 origin data:refs/remotes/origin/data || true
         git checkout --orphan data-tmp
         git rm -rf --quiet . 2>/dev/null || true
         git clean -fdx

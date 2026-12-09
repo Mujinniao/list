@@ -1,0 +1,41 @@
+! comment line
+[Adblock Plus 2.0]
+||Ads.Example.com^
+||tracker.com^
+@@||tracker.com^
+@@||sub.ads.example.com^
+0.0.0.0 foo.com bar.com
+||https://x.com^
+||https://frag.com/path#anchor
+##.globalad
+#@#.globalad
+example.com##.ad
+example.com#@#.ad
+example.org#$#body{display:none}
+example.org#@$#body{display:none}
+||imp.com^$important
+@@||imp.com^
+||imp2.com^$important
+@@||imp2.com^$important
+||a.com^$badfilter
+||a.com^
+||node^$popup,,,
+||dotdomain.com.^
+||UPPER.COM
+||example.com^
+@@||a.b.c.d.e.f.g.h.example.com^
+||spaced.com^   # trailing comment
+||parent2.com^
+@@||keep.parent2.com^$important
+||https://frag.example.net/p#a
+@@||https://frag.example.net/p#a
+||https://opt.example.net/x#y$important
+@@||*.foo.example.com^
+@@||aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.com^
+||wildroot.example^
+@@||*.wildroot.example^
+||nd.example.net^
+@@||nd.example.net/path
+@@||nd.example.net^$document
+@@||nd.example.net^$client=1.2.3.4
+@@/ads[0-9]+\.example/

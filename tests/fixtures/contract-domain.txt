@@ -1,0 +1,10 @@
+||ads.example.com^
+@@||sub.ads.example.com^
+||cdn.example.net^
+@@||x.cdn.example.net^
+||example.org^
+@@||keep.example.org^$important
+||tracker.test^
+@@||api.tracker.test^$important
+||wild.example.net^
+@@||*.allow.wild.example.net^

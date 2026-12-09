@@ -1,0 +1,12 @@
+@@/ads[0-9]+\.example/
+@@||nd.example.net/path
+@@||nd.example.net^$client=1.2.3.4
+@@||nd.example.net^$document
+example.com##.ad
+example.com#@#.ad
+example.org#$#body{display:none}
+example.org#@$#body{display:none}
+||frag.com/path
+||imp.com^$important
+||node^$popup
+||opt.example.net/x$important
